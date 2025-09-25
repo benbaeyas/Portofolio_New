@@ -19,7 +19,7 @@ const Resume = () => {
                 </p>
                 <div className="items-center justify-center space-x-4 mb-16 mt-10">
                     <a
-                        href="#"
+                        href="/resume.pdf"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-white text-[#323443] rounded-lg inline-flex items-center justify-center px-4 py-2.5 transition-transform hover:scale-105"
