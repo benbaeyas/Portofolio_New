@@ -21,12 +21,12 @@ const Main = () => {
 			<Drawable />
 
 			{/* Interests Section */}
-			<div className='flex flex-col md:flex-row gap-[30px] mt-[35px] md:mt-[69px]'>
+			<div className='flex flex-col lg:flex-row gap-[30px] mt-[35px] lg:mt-[69px]'>
 				<div className='flex-[2]'>
-					<div className='text-[15px] md:text-[28px] font-sora text-[#FBFBFB] md:leading-[72px]'>
+					<div className='text-[16px] md:text-[28px] font-sora text-[#FBFBFB] md:leading-[72px]'>
 						what i am interested for
 					</div>
-					<div className='text-[10px] md:text-[18px] text-[#d6d6d6] '>
+					<div className='text-[12px] md:text-[18px] text-[#d6d6d6] '>
 						i am interested in web development, especially in frontend engineering and data analysis.
 					</div>
 				</div>
@@ -75,7 +75,7 @@ const Main = () => {
 						<div className='text-[15px] md:text-[28px] font-sora text-[#FBFBFB] md:leading-[72px]'>
 							A wise man once said
 						</div>
-						<div className='text-[10px] md:text-[18px] text-[#d6d6d6] ' data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" data-aos-once="true">
+						<div className='text-[12px] md:text-[18px] text-[#d6d6d6] ' data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" data-aos-once="true">
 							"Yesterday is history, tomorrow is a mystery, but today is a gift. That is why it is called the present." So maybe today is the gift, that you here to see my portfolio, and i hope you like it.
 						</div>
 					</div>

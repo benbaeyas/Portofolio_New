@@ -2,11 +2,13 @@ import IdeRe from '../assets/Picture/IdeRe.png';
 import UMKMCashier from '../assets/Picture/UMKM Cashier.png';
 import MusicManagementSystem from '../assets/Picture/Music Management System.png';
 import DataAnalysis from '../assets/Picture/Data Analysis.png';
+import DropZone from '../assets/Picture/DropZone.png';
 
 import {
 	FaPython,
 	FaJava,
 	FaLaravel,
+	FaReact,
 } from "react-icons/fa";
 
 export const DataProject = [
@@ -47,5 +49,14 @@ export const DataProject = [
         urlgit: "",
         tech:<FaPython/>
 
+    },
+    {
+        id: 5,
+        title: "DropZone",
+        description: "The marketplace website for items games and top up games for gamers to buy and sell items.",
+        backgroundImg: DropZone,
+        urldemo: "https://dropzone-marketplace.netlify.app/",
+        urlgit: "https://github.com/benbaeyas/Project_Dropzone",
+        tech:<FaReact/>
     }
 ]
