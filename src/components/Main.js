@@ -23,16 +23,16 @@ const Main = () => {
 			{/* Interests Section */}
 			<div className='flex flex-col lg:flex-row gap-[30px] mt-[35px] lg:mt-[69px]'>
 				<div className='flex-[2]'>
-					<div className='text-[16px] md:text-[28px] font-sora text-[#FBFBFB] md:leading-[72px]'>
+					<div className='text-[16px] md:text-[28px] font-sora text-[#FBFBFB]'>
 						what i am interested for
 					</div>
 					<div className='text-[12px] md:text-[18px] text-[#d6d6d6] '>
 						i am interested in web development, especially in frontend engineering and data analysis.
 					</div>
 				</div>
-				<div className='flex flex-col items-center justify-center md:justify-normal md:flex-row  gap-[30px]  flex-[3]'>
+				<div className='flex flex-col items-center justify-center md:justify-normal md:flex-row gap-[30px] flex-[3]'>
 					{/* Frontend Card */}
-					<div className='relative flex flex-col justify-center items-center px-3 pt-8 pb-4 w-[262px] bg-[#323443] rounded-[12px] mt-[36px] md:mt-0 hover:scale-110 ease-in-out duration-300'>
+					<div className='relative flex flex-col justify-center items-center px-3 pt-8 pb-4 w-[262px] border border-zinc-600 bg-[#323443] rounded-[12px] mt-[36px] md:mt-4'>
 						<div className='absolute top-[-36px] p-[1px] rounded-full bg-[linear-gradient(134deg,_#4CA9FF_40.75%,_#8f5cff_90.52%)]'>
 							<div className='bg-[#3A3636] p-[17px] rounded-full'>{frontend}</div>
 						</div>
@@ -45,7 +45,7 @@ const Main = () => {
 						</div>
 					</div>
 					{/* Data analysis Card */}
-					<div className='relative flex flex-col justify-center items-center px-3 pt-8 pb-4 w-[262px] bg-[#323443] rounded-[12px] mt-[36px] md:mt-0 hover:scale-110 ease-in-out duration-300'>
+					<div className='relative flex flex-col justify-center items-center px-3 pt-8 pb-4 w-[262px] border border-zinc-600 bg-[#323443] rounded-[12px] mt-[36px] md:mt-4'>
 						<div className='absolute top-[-36px] p-[1px] rounded-full bg-[linear-gradient(134deg,_#4CA9FF_40.75%,_#8f5cff_90.52%)]'>
 							<div className='bg-[#3A3636] p-[17px] rounded-full'>{database}</div>
 						</div>
@@ -72,7 +72,7 @@ const Main = () => {
 					</div>
 					{/* Life Goals Text */}
 					<div className='flex flex-col ml-2 md:ml-9 mr-5 flex-1 max-w-[499px] '>
-						<div className='text-[15px] md:text-[28px] font-sora text-[#FBFBFB] md:leading-[72px]'>
+						<div className='text-[15px] md:text-[28px] font-sora text-[#FBFBFB]'>
 							A wise man once said
 						</div>
 						<div className='text-[12px] md:text-[18px] text-[#d6d6d6] ' data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" data-aos-once="true">
@@ -82,7 +82,7 @@ const Main = () => {
 				</div>
 				{/* Social Media Links */}
 				<div className='mt-[35px] md:mt-0 md:ml-[86px] flex flex-col gap-3'>
-					<div className='text-[15px] md:text-[28px] font-sora text-[#FBFBFB] md:leading-[72px]' data-aos="fade-up" data-aos-duration="1000" data-aos-once="true">
+					<div className='text-[15px] md:text-[28px] font-sora text-[#FBFBFB]' data-aos="fade-up" data-aos-duration="1000" data-aos-once="true">
 						Lets Connect
 					</div>
 					<div className='flex gap-[17px]' data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" data-aos-once="true">

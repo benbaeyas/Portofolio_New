@@ -1,4 +1,5 @@
 import React from 'react'
+import CV from '../assets/CV Andreas Benaya.pdf';
 
 const Resume = () => {
     const today = new Date();
@@ -6,7 +7,7 @@ const Resume = () => {
     
     return (
         <section id='resume'>
-            <div className="relative bg-[#323443] text-[#FBFBFB] py-20 px-4 sm:px-8 md:px-16 overflow-hidden font-sora" data-aos="fade-up" data-aos-duration="1000" data-aos-once="true">
+            <div className="relative border border-zinc-600 bg-[#323443] text-[#FBFBFB] py-20 px-4 sm:px-8 md:px-16 overflow-hidden font-sora rounded-md" data-aos="fade-up" data-aos-duration="1000" data-aos-once="true" data-aos-delay="300">
                 <div 
                     className="absolute bottom-0 left-1/2 -translate-x-1/2 text-[20vw] md:text-[15vw] font-black text-[#FBFBFB] opacity-10 pointer-events-none z-0"
                     aria-hidden="true"
@@ -19,7 +20,7 @@ const Resume = () => {
                 </p>
                 <div className="items-center justify-center space-x-4 mb-16 mt-10">
                     <a
-                        href="/resume.pdf"
+                        href={CV}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-white text-[#323443] rounded-lg inline-flex items-center justify-center px-4 py-2.5 transition-transform hover:scale-105"

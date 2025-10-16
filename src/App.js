@@ -23,7 +23,7 @@ function App() {
           <Skills />
           <hr className='bg-[#4D4D4D] border-none h-[1px] my-5' data-aos="fade-up" data-aos-duration="1000" data-aos-once="true" />
           <Projects />
-          <hr className='bg-[#4D4D4D] border-none h-[1px] my-10' data-aos="fade-up" data-aos-duration="500" data-aos-once="true" />
+          <hr className='bg-[#4D4D4D] border-none h-[1px] my-10' data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay="700" />
           <Resume />
         </div>
       </div>

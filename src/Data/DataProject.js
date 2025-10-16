@@ -4,13 +4,6 @@ import MusicManagementSystem from '../assets/Picture/Music Management System.png
 import DataAnalysis from '../assets/Picture/Data Analysis.png';
 import DropZone from '../assets/Picture/DropZone.png';
 
-import {
-	FaPython,
-	FaJava,
-	FaLaravel,
-	FaReact,
-} from "react-icons/fa";
-
 export const DataProject = [
     {
         id: 1,
@@ -19,7 +12,7 @@ export const DataProject = [
         backgroundImg: IdeRe,
         urldemo: "",
         urlgit: "https://github.com/benbaeyas/Project_IdeRe",
-        tech:<FaLaravel/>
+        tech: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt='laravel' className='h-24 w-24'/>
     },
     {
         id: 2,
@@ -28,7 +21,8 @@ export const DataProject = [
         backgroundImg: UMKMCashier,
         urldemo: "",
         urlgit: "https://github.com/benbaeyas/Project_program_kasir_sederhana",
-        tech:<FaJava/>
+        tech: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt='java' className='h-24 w-24'/>
+          
     },
     {
         id: 3,
@@ -37,7 +31,8 @@ export const DataProject = [
         backgroundImg: MusicManagementSystem,
         urldemo: "",
         urlgit: "https://github.com/benbaeyas/Project_program_Music_Library_Management",
-        tech:<FaJava/>
+        tech: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt='java' className='h-24 w-24'/>
+          
 
     },
     {
@@ -47,7 +42,7 @@ export const DataProject = [
         backgroundImg: DataAnalysis,
         urldemo: "https://colab.research.google.com/drive/1ITKT29Wta2nBsNrlNZHRKyTaAQNuWI_t#scrollTo=bMe0c6yeTQtZ",
         urlgit: "",
-        tech:<FaPython/>
+        tech: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt='python' className='h-24 w-24'/>
 
     },
     {
@@ -57,6 +52,7 @@ export const DataProject = [
         backgroundImg: DropZone,
         urldemo: "https://dropzone-marketplace.netlify.app/",
         urlgit: "https://github.com/benbaeyas/Project_Dropzone",
-        tech:<FaReact/>
+        tech: <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt='react' className='h-24 w-24'/>
+          
     }
 ]
